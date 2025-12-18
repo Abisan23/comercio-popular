@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    
+      <!-- Primary Meta Tags -->
+      <title>Comercio popular sobre ruedas</title>
+      <meta name="title" content="Comercio popular sobre ruedas">
+      <meta name="description"
+          content="El comercio ambulante se sostiene en el trabajo autónomo. Se distingue por su flexibilidad y capacidad de adaptación constante, lo que la convierte en un mecanismo de inserción y resiliencia económica. Enmarcado en la caseridad y motilidad. La motilidad le da al comerciante la oportunidad de estar ahí. Mientras la caseridad le da al comerciante la estabilidad para quedarse.
+Ambas fuerzas, la adaptabilidad del movimiento y la lealtad del afecto, demuestran que el ingenio humano es el verdadero motor que impulsa la economía sobre ruedas en la ciudad.">
+     <meta property="og:image" content="https://bicidatos.org/bici-blog/comercio-popular-sobre-ruedas.jpg">
+  
+      <!-- Open Graph / Facebook -->
+      <meta property="og:type" content="website">
+      <meta property="og:title" content="Comercio popular sobre ruedas.">
+      <meta property="og:description"
+          content="El comercio ambulante se sostiene en el trabajo autónomo. Se distingue por su flexibilidad y capacidad de adaptación constante, lo que la convierte en un mecanismo de inserción y resiliencia económica. Enmarcado en la caseridad y motilidad. La motilidad le da al comerciante la oportunidad de estar ahí. Mientras la caseridad le da al comerciante la estabilidad para quedarse.
+Ambas fuerzas, la adaptabilidad del movimiento y la lealtad del afecto, demuestran que el ingenio humano es el verdadero motor que impulsa la economía sobre ruedas en la ciudad.">
+      <meta property="og:image" content="https://bicidatos.org//bici-blog/comercio-popular-sobre-ruedas.jpg">
+  
+      <!-- Twitter -->
+      <meta property="twitter:card" content="summary_large_image">
+      <meta property="twitter:title" content="Comercio popular sobre ruedas">
+      <meta property="twitter:description"
+          content="El comercio ambulante se sostiene en el trabajo autónomo. Se distingue por su flexibilidad y capacidad de adaptación constante, lo que la convierte en un mecanismo de inserción y resiliencia económica. Enmarcado en la caseridad y motilidad. La motilidad le da al comerciante la oportunidad de estar ahí. Mientras la caseridad le da al comerciante la estabilidad para quedarse.
+Ambas fuerzas, la adaptabilidad del movimiento y la lealtad del afecto, demuestran que el ingenio humano es el verdadero motor que impulsa la economía sobre ruedas en la ciudad.
+">
+      <meta property="twitter:image" content="https://bicidatos.org/bici-blog/comercio-popular-sobre-ruedas.jpg">
+  
+    
+    
+    <title>Comercio popular sobre ruedas</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/scrollama"></script>
+    <script src="script.js" defer></script>
+    <style>
+        .lang-switch {
+            position: fixed;
+            top: 10px;
+            right: 10px;
+            z-index: 1000;
+            display: flex;
+            align-items: center;
+        }
+
+        .lang-switch input {
+            display: none;
+        }
+
+        .slider {
+            position: relative;
+            width: 60px;
+            height: 34px;
+            background-color: #ccc;
+            border-radius: 34px;
+            cursor: pointer;
+            transition: background-color 0.4s;
+            margin: 0 10px;
+        }
+
+        .slider:before {
+            content: "";
+            position: absolute;
+            width: 26px;
+            height: 26px;
+            left: 4px;
+            bottom: 4px;
+            background-color: white;
+            border-radius: 50%;
+            transition: transform 0.4s;
+        }
+
+        input:checked+.slider {
+            background-color: #ccc;
+        }
+
+        input:checked+.slider:before {
+            transform: translateX(26px);
+        }
+
+        .lang-label {
+            color: white;
+            text-shadow: 1px 1px 2px black;
+            font-size: 12px;
+        }
+
+        @media (max-width: 600px) {
+            .slider {
+                width: 30px;
+                height: 17px;
+            }
+
+            .slider:before {
+                width: 13px;
+                height: 13px;
+                left: 2px;
+                bottom: 2px;
+            }
+
+            input:checked+.slider:before {
+                transform: translateX(13px);
+            }
+
+            .lang-label {
+                font-size: 8px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- boton para cambiar de idioma -->
+    <div class="lang-switch">
+        <span class="lang-label">Español</span>
+        <input type="checkbox" id="lang-toggle" onclick="switchLanguage()">
+        <label for="lang-toggle" class="slider"></label>
+        <span class="lang-label">Ingles</span>
+    </div>
+    <main>
+        <section id="intro" class="scrolly">
+            <figure id="intro-fig" class="figure__full">
+                <img src="img/comercio-ruedas.gif" class="image__full">
+                <div class="overlay"></div>
+                <div id="canvas"></div>
+            </figure>
+        </section>
+
+        <section class="scrolly">
+            <figure class="figure__full">
+                <img src="img/1.jpg" class="image__full">
+            </figure>
+            <!-- español -->
+            <article class="lang-espanol article__center">
+                <div class="step" data-step="1">
+                <p>El comercio informal en Bolivia es un fenómeno estructural con una tasa muy alta, representando más del 70% de la fuerza laboral, impulsado principalmente por la falta de empleo formal, la precariedad económica y la necesidad de subsistencia.</p>
+                </div>
+            </article>
+            <!-- otro idioma -->
+            <article class="lang-otro article__center">
+                <div class="step" data-step="1">
+                    <p>Informal trade in Bolivia is a structural phenomenon with a very high rate, representing more than 70% of the labor force, driven mainly by the lack of formal employment, economic precariousness and the need for subsistence.</p>
+                </div>
+            </article>
+ <!-- español -->
+            <article class="lang-espanol article__center">
+                <div class="step" data-step="2">
+                    <p><b>La limitada oferta de empleos en el sector formal y la baja remuneración incentivan la migración hacia la informalidad. Encontrando en el comercio popular una forma de emprender ante la falta de alternativas. </p>
+                </div>
+            </article>
+            <!-- otro idioma -->
+            <article class="lang-otro article__center">
+                <div class="step" data-step="2">
+                    <p>The limited supply of jobs in the formal sector and low remuneration incentivize migration to informality. Finding in popular commerce a way of undertaking in the face of the lack of alternatives.</div>
+            </article>
+
+            <!-- español -->
+            <article class="lang-espanol article__center">
+                <div class="step" data-step="3">
+                    <p>El comercio popular fue diversificándose en ocupaciones fijas y ambulantes. La diferencia radica en la permanencia y la infraestructura del punto de venta, siendo el fijo un establecimiento anclado y el ambulante uno itinerante o temporal. </p>
+                </div>
+            </article>
+            <!-- otro idioma -->
+            <article class="lang-otro article__center">
+                <div class="step" data-step="3">
+                    <p>Popular trade was diversifying into fixed and itinerant occupations. The difference lies in the permanence and infrastructure of the point of sale, being the fixed an anchored establishment and the mobile one itinerant or temporary.</p>
+                </div>
+            </article>
+
+        </section>
+
+        <section class="scrolly">
+            <figure class="figure__full">
+                <img src="img/2.jpg" class="image__full">
+            </figure>
+        </section>
+
+          <section class="scrolly">
+            <figure class="figure__full">
+                <img src="img/3.jpg" class="image__full">
+            </figure>
+        </section>
+
+        <section class="scrolly">
+            <figure class="figure__full">
+                <img src="img/1.jpg" class="image__full">
+            </figure>
+            <!-- español -->
+            <article class="lang-espanol article__center">
+                <div class="step" data-step="1">
+                    <p>El comercio ambulante se sostiene en el trabajo autónomo. Se distingue por su flexibilidad y capacidad de adaptación constante, lo que la convierte en un mecanismo de inserción y resiliencia económica. Enmarcado en la caseridad y motilidad.</p>
+                </div>
+            </article>
+            <!-- otro idioma -->
+            <article class="lang-otro article__center">
+                <div class="step" data-step="1">
+                    <p>The ambulant trade is sustained in the autonomous work. It is distinguished by its flexibility and capacity for constant adaptation, which makes it a mechanism of insertion and economic resilience. Framed in homeliness and motility.</p>
+                </div>
+            </article>
+        </section>
+
+         <section class="scrolly">
+            <figure class="figure__full">
+                <img src="img/caseridad.gif" class="image__full">
+            </figure>
+        </section>
+
+        <section class="scrolly">
+            <figure class="figure__full">
+                <img src="img/4.png" class="image__full">
+            </figure>
+            <!-- español -->
+            <article class="lang-espanol article__center">
+                <div class="step" data-step="1">
+                    <p>La caseridad entendida como el vínculo de confianza, familiaridad y lealtad recíproca que se establece entre un vendedor y su cliente habitual (el "casero" o la "casera"). Funciona como una estrategia de fidelización clave para la subsistencia del vendedor ambulante.</p>
+                </div>
+            </article>
+            <!-- otro idioma -->
+            <article class="lang-otro article__center">
+                <div class="step" data-step="1">
+                    <p>Homesickness understood as the bond of trust, familiarity, and reciprocal loyalty that is established between a salesman and his usual customer (the "homemaker" or the "homemaker"). It functions as a key loyalty strategy for the subsistence of the hawker.</p>
+                </div>
+            </article>
+
+<!-- español -->
+            <article class="lang-espanol article__center">
+                <div class="step" data-step="2">
+                    <p>El vendedor conoce los gustos y las necesidades de su cliente. Puede anticipar pedidos, guardar productos especiales o dar "yapa" (una pequeña cantidad adicional de producto gratis). Esto es la personalización del servicio informal. Donde la “yapa” no es solo un obsequio; es la renovación simbólica del pacto de lealtad.</p>
+                </div>
+            </article>
+            <!-- otro idioma -->
+            <article class="lang-otro article__center">
+                <div class="step" data-step="2">
+                    <p>The salesman knows the tastes and needs of his customer. It can anticipate orders, save special products or give "yapa" (a small additional amount of free product). This is the personalization of informal service. Where the “yapa” is not just a gift; it is the symbolic renewal of the covenant of allegiance.</p>
+                </div>
+            </article>
+
+        </section>
+
+  <section class="scrolly">
+            <figure class="figure__full">
+                <img src="img/motilidad.gif" class="image__full">
+            </figure>
+        </section>
+
+        <section class="scrolly">
+            <figure class="figure__full">
+                <img src="img/5.jpg" class="image__full">
+            </figure>
+            <!-- español -->
+            <article class="lang-espanol article__center">
+                <div class="step" data-step="1">
+                    <p>La motilidad se refiere al potencial o la capacidad que tienen los vendedores ambulantes y su actividad para ser móviles y operar de manera efectiva en el entorno urbano. Se centra en las negociaciones cotidianas —espacio-temporales y sociales— que permiten a los comerciantes callejeros ejercer su actividad.</p>
+                </div>
+            </article>
+            <!-- otro idioma -->
+            <article class="lang-otro article__center">
+                <div class="step" data-step="1">
+                    <p>Motility refers to the potential or ability that street vendors and their activity have to be mobile and operate effectively in the urban environment. It focuses on the everyday negotiations—spatio-temporal and social—that enable street traders to exercise their activity.</p>
+                </div>
+            </article>
+                 <!-- español -->
+            <article class="lang-espanol article__center">
+                <div class="step" data-step="2">
+                    <p>Esta motilidad les permite instalarse donde se produce el mayor flujo de compradores, incluso si es solo por unos minutos. Ante la presencia de guardias municipales, el puesto se pliega y se retira a la velocidad de la necesidad.</p>
+                </div>
+            </article>
+            <!-- otro idioma -->
+            <article class="lang-otro article__center">
+                <div class="step" data-step="2">
+                    <p>This motility allows them to install themselves where the greatest flow of shoppers occurs, even if it is only for a few minutes. In the face of the presence of municipal guards, the post folds and retreats at the speed of necessity.</p>
+                </div>
+            </article>
+        </section>
+
+       <section class="scrolly">
+            <figure class="figure__full">
+                <img src="img/1.jpg" class="image__full">
+            </figure>
+            <!-- español -->
+            <article class="lang-espanol article__center">
+                <div class="step" data-step="1">
+                    <p>El éxito del ambulante depende también de su motilidad relacional. Las redes de parentesco y amistad proveen de información crucial sobre los operativos de la Intendencia, permitiendo a los vendedores actuar con anticipación.</p>
+                </div>
+            </article>
+            <!-- otro idioma -->
+            <article class="lang-otro article__center">
+                <div class="step" data-step="1">
+                    <p>The success of the ambulant also depends on his relational motility. Kinship and friendship networks provide crucial information about City Hall operations, allowing vendors to act proactively.</p>
+                </div>
+            </article>
+
+            <!-- español -->
+            <article class="lang-espanol article__center">
+                <div class="step" data-step="2">
+                    <p>Los vendedores ambulantes operan dentro de una red de información no oficial. "¿Dónde están los guardias municipales hoy?" Esta información, pasada en susurros, es la que les permite acceder a los espacios más lucrativos y esquivar los riesgos. La motilidad no es solo individual; es una motilidad colectiva que se basa en la confianza mutua y la solidaridad informal.</p>
+                </div>
+            </article>
+            <!-- otro idioma -->
+            <article class="lang-otro article__center">
+                <div class="step" data-step="2">
+                    <p>Street vendors operate within an unofficial information network. "Where are the municipal guards today?" This information, passed in whispers, is what allows them to access the most lucrative spaces and dodge the risks. Motility is not just individual; it is a collective motility that relies on mutual trust and informal solidarity.</p>
+                </div>
+            </article>
+
+
+        </section>    
+
+               <section class="scrolly">
+            <figure class="figure__full">
+                <img src="img/6.png" class="image__full">
+            </figure>
+            <!-- español -->
+            <article class="lang-espanol article__center">
+                <div class="step" data-step="1">
+                    <p>En Cochabamba, el comercio popular tiene raíces anteriores incluso a la fundación de la ciudad, cuando las ferias o qhatus articulaban el intercambio de productos. Con el paso del tiempo, esta tradición se consolidó en varios mercados en los próximos años dando origen a lo que hoy conocemos como La Cancha.</p>
+                </div>
+            </article>
+            <!-- otro idioma -->
+            <article class="lang-otro article__center">
+                <div class="step" data-step="1">
+                    <p>In Cochabamba, popular commerce has roots dating back even to the founding of the city, when fairs or markets articulated the exchange of products. With the passage of time, this tradition consolidated in several markets over the next few years giving rise to what we know today as La Cancha.</p>
+                </div>
+            </article>
+        </section> 
+
+ <section class="scrolly" data-flourishid="26615737">
+            <figure class="figure__full">
+                <div class="flourish-embed flourish-survey" data-src="visualisation/26615737"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/visualisation/26615737/thumbnail" width="100%" alt="survey visualization" /></noscript></div>
+            </figure>
+
+            <article class="article__left">
+                
+                <!-- español -->
+            <article class="lang-espanol article__center">
+                <div class="step" data-step="1">
+                    <p>El comercio popular fue ocupando puestos fijos en los mercados y, al mismo tiempo, se extendió hacia las calles aledañas. Esta expansión del comercio ambulante trajo consigo una marcada diversificación. Sus diferencias se definen por los productos que venden, los lugares donde trabajan y las estrategias que emplean para ofrecer sus mercancías.</p>
+                </div>
+            </article>
+            <!-- otro idioma -->
+            <article class="lang-otro article__center">
+                <div class="step" data-step="1">
+                    <p>Popular trade was occupying fixed stalls in the markets and, at the same time, extended towards the neighboring streets. This expansion of the hawking trade brought with it a marked diversification. Their differences are defined by the products they sell, the places they work and the strategies they employ to offer their wares.</p>
+                </div>
+            </article>
+            </article>
+
+            </article>
+        </section>
+
+                                       <section class="scrolly">
+            <figure class="figure__full">
+                <img src="img/mapa.jpg" class="image__full">
+            </figure>
+            <!-- español -->
+            <article class="lang-espanol article__center">
+                <div class="step" data-step="1">
+                    <p>Desde la perspectiva del mapa de calor, la mayor intensidad del comercio ambulante se localiza en corredores específicos —especialmente el eje de la calle Punata y sus conexiones con San Martín, Tarata y Honduras— así como en la proximidad de nodos de transporte y áreas comerciales consolidadas. Estas concentraciones no son aleatorias: corresponden a espacios donde la circulación de personas es constante, diversa y repetitiva, generando condiciones favorables para el intercambio inmediato.</p>
+                </div>
+            </article>
+            <!-- otro idioma -->
+            <article class="lang-otro article__center">
+                <div class="step" data-step="1">
+                    <p>From the heatmap perspective, the greatest intensity of ambulatory trade is localized in specific corridors—especially the Punata Street axis and its connections with San Martin, Tarata, and Honduras—as well as in the proximity of transportation nodes and consolidated commercial areas. These concentrations are not random: they correspond to spaces where the circulation of people is constant, diverse and repetitive, generating favorable conditions for immediate exchange.</p>
+                </div>
+            </article>
+        </section> 
+
+ <section class="scrolly" data-flourishid="26618051">
+            <figure class="figure__full">
+                <div class="flourish-embed flourish-chart" data-src="visualisation/26618051"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/visualisation/26618051/thumbnail" width="100%" /></noscript></div>
+            </figure>
+
+            <article class="article__left">
+                
+                    <!-- español -->
+            <article class="lang-espanol article__center">
+                <div class="step" data-step="1">
+                    <p>La composición de los rubros muestra un claro predominio de actividades vinculadas al consumo cotidiano. La comida concentra la mayor parte de la oferta, lo que evidencia que la venta de alimentos preparados o listos para el consumo es el eje principal de la actividad comercial. Este rubro se complementa de manera importante con la venta de refrescos, que también tiene una presencia significativa, reforzando el carácter alimentario del conjunto.
+En segundo lugar, destaca la ropa para personas, que incluye prendas de vestir, calzado y artículos básicos, reflejando una fuerte demanda de bienes de uso personal y cotidiano.</p>
+                </div>
+            </article>
+            <!-- otro idioma -->
+            <article class="lang-otro article__center">
+                <div class="step" data-step="1">
+                    <p>The composition of the items shows a clear predominance of activities linked to everyday consumption. Food concentrates the bulk of the supply, which evidences that the sale of prepared or ready-to-consume food is the main axis of commercial activity. This item is complemented in an important way by the sale of refreshments, which also has a significant presence, reinforcing the food character of the set.
+Secondly, it highlights clothing for people, which includes garments, footwear and basic items, reflecting a strong demand for personal and daily use goods.</p>
+                </div>
+            </article>
+
+            </article>
+        </section>
+
+ <section class="scrolly" data-flourishid="26618173">
+            <figure class="figure__full">
+                <div class="flourish-embed flourish-chart" data-src="visualisation/26618173"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/visualisation/26618173/thumbnail" width="100%" alt="chart visualization" /></noscript></div>
+            </figure>
+
+            <article class="article__left">
+                
+                 <!-- español -->
+            <article class="lang-espanol article__center">
+                <div class="step" data-step="1">
+                    <p>Los bicicargos, carritos y carretillas no son simples herramientas; son el centro de vida y la máxima expresión de la motilidad. Están diseñados para ser mini-negocios completos (cocinas, almacenes, escaparates) que deben ser empujados, frenados, girados y, sobre todo, ocultados con un esfuerzo físico considerable. El potencial de movimiento (la motilidad) exige un alto precio en fuerza y resistencia corporal.</p>
+                </div>
+            </article>
+            <!-- otro idioma -->
+            <article class="lang-otro article__center">
+                <div class="step" data-step="1">
+                    <p>Bicycle carts, carts and wheelbarrows are not simple tools; are the center of life and the maximum expression of motility. They are designed to be complete mini-businesses (kitchens, warehouses, storefronts) that must be pushed, braked, turned and, above all, concealed with considerable physical effort. Movement potential (motility) exacts a high price in strength and bodily endurance.</p>
+                </div>
+            </article>
+
+            </article>
+        </section>
+
+                               <section class="scrolly">
+            <figure class="figure__full">
+                <img src="img/1.jpg" class="image__full">
+            </figure>
+            <!-- español -->
+            <article class="lang-espanol article__center">
+                <div class="step" data-step="1">
+                    <p>Imaginemos a Don Juan, vendedor de pollo. Su motilidad no es solo empujar su carrito. Su motilidad es el conocimiento intuitivo de la ciudad. La calle, que es para el tránsito, se convierte en una extensión de su cocina, su punto de venta. El tiene la habilidad de transformar una acera estéril en un nicho comercial rentable, sin un permiso formal, solo con base en la negociación silenciosa con el flujo peatonal.
+
+</p>
+                </div>
+            </article>
+            <!-- otro idioma -->
+            <article class="lang-otro article__center">
+                <div class="step" data-step="1">
+                    <p>Imagine Don Juan, chicken vendor. His motility is not just pushing his cart. Its motility is the intuitive knowledge of the city. The street, which is for traffic, becomes an extension of his kitchen, his outlet. It has the ability to transform a barren sidewalk into a profitable commercial niche, without a formal permit, based solely on silent negotiation with pedestrian flow.</p>
+                </div>
+            </article>
+
+<!-- español -->
+            <article class="lang-espanol article__center">
+                <div class="step" data-step="2">
+                    <p>El vendedor ambulante vive en una dimensión de elasticidad temporal. La hora del almuerzo es una oportunidad. Si Don Juan llega tarde, su potencial de venta se esfuma.
+Cuando aparece un guardia municipal, la motilidad se vuelve una estrategia de supervivencia, aunque legalmente el espacio público le esté vetado, el vendedor ambulante tiene la capacidad de esfumarse, de volverse temporalmente invisible, y volver a aparecer. </p>
+                </div>
+            </article>
+            <!-- otro idioma -->
+            <article class="lang-otro article__center">
+                <div class="step" data-step="2">
+                    <p>The hawker lives in a dimension of temporal elasticity. Lunchtime is an opportunity. If Don Juan arrives late, his sales potential evaporates.
+When a municipal guard appears, motility becomes a survival strategy, even if public space is legally vetted to him, the hawker has the ability to smother himself, to become temporarily invisible, and to reappear.</p>
+                </div>
+            </article>
+
+<!-- español -->
+            <article class="lang-espanol article__center">
+                <div class="step" data-step="3">
+                    <p>Los vendedores ambulantes deben ser rápidos en instalarse en los puntos de mayor afluencia de gente (motilidad ofensiva) y aún más rápidos en replegarse cuando se sienten amenazados por la autoridad (motilidad defensiva). Su éxito depende de su habilidad para ocupar el espacio sin poseerlo.</p>
+                </div>
+            </article>
+            <!-- otro idioma -->
+            <article class="lang-otro article__center">
+                <div class="step" data-step="3">
+                    <p>Street vendors must be quick to settle at points of greatest influx of people (offensive motility) and even quicker to refold when they feel threatened by authority (defensive motility). Its success depends on its ability to occupy space without possessing it.</p>
+                </div>
+            </article>
+</section> 
+<section class="scrolly">
+            <figure class="figure__full">
+<iframe width="1300" height="600" src="https://www.youtube.com/embed/a6cQ43VsA4I?si=71hHfIylyCW-6CSD" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</figure> </section> 
+
+                                       <section class="scrolly">
+            <figure class="figure__full">
+                <img src="img/1.jpg" class="image__full">
+            </figure>
+            <!-- español -->
+            <article class="lang-espanol article__center">
+                <div class="step" data-step="1">
+                    <p>La motilidad le da al comerciante la oportunidad de estar ahí. Mientras la caseridad le da al comerciante la estabilidad para quedarse.
+Ambas fuerzas, la adaptabilidad del movimiento y la lealtad del afecto, demuestran que el ingenio humano es el verdadero motor que impulsa la economía sobre ruedas en la ciudad.</p>
+                </div>
+            </article>
+            <!-- otro idioma -->
+            <article class="lang-otro article__center">
+                <div class="step" data-step="1">
+                    <p>Motility gives the trader the opportunity to be there. While homeliness gives the merchant the stability to stay.
+Both forces, the adaptability of movement and the loyalty of affection, demonstrate that human ingenuity is the real engine that propels the economy on wheels in the city.</p>
+                </div>
+            </article>
+        </section> 
+
+       <section class="scrolly">
+            <figure class="figure__full">
+                <img src="img/credito.gif" class="image__full">
+            </figure>
+        </section>
+
+    </main>
+
+
+    <script>
+        function switchLanguage() {
+            const langEspanol = document.querySelectorAll('.lang-espanol');
+            const langOtro = document.querySelectorAll('.lang-otro');
+            const toggle = document.getElementById('lang-toggle');
+
+            langEspanol.forEach(el => el.style.display = el.style.display === 'none' ? 'block' : 'none');
+            langOtro.forEach(el => el.style.display = el.style.display === 'none' ? 'block' : 'none');
+        }
+
+        // Initially hide the Aymara content
+        document.addEventListener('DOMContentLoaded', () => {
+            document.querySelectorAll('.lang-otro').forEach(el => el.style.display = 'none');
+        });
+        // Initially hide the Aymara content
+        document.addEventListener('DOMContentLoaded', () => {
+            document.querySelectorAll('.lang-otro').forEach(el => el.style.display = 'none');
+        });
+    </script>
+
+</body>
+
+</html>
